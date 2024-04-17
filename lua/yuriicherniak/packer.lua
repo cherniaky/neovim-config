@@ -24,6 +24,7 @@ return require('packer').startup(function(use)
     }
 
     use('nvim-treesitter/nvim-treesitter-context')
+    use('mfussenegger/nvim-jdtls')
 
     use('theprimeagen/harpoon')
     use('mbbill/undotree')
